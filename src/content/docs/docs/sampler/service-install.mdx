@@ -45,7 +45,7 @@ In push mode, the sampler sends samples over HTTPS to a [self-hosted Towertail s
     ```
 </Steps>
 
-The command saves the settings and the token in the folder `~/.towertail`. The token file has mode 0600. Then the command prints `started, pid <N>`. The sampler sends one sample every 30 seconds by default. A Towertail server can order another interval. The cloud orders 5 s while a page shows the host, and 30 s at other times.
+The command saves the settings and the token in the folder `~/.towertail`. The token file has mode 0600. Then the command prints `started, pid <N>`. The sampler sends one sample every 10 seconds by default. A Towertail server can order another interval. The cloud orders 5 s while a page shows the host, and 10 s at other times.
 
 ## Start options
 
@@ -53,7 +53,7 @@ The command saves the settings and the token in the folder `~/.towertail`. The t
 | --- | --- | --- |
 | `--endpoint` | (required) | The URL of the Towertail server. |
 | `--token-file` | (required) | The file with the sampler token. Use `-` to read one line from stdin. |
-| `--interval` | `30s` | The time between two samples. |
+| `--interval` | `10s` | The time between two samples. |
 | `--allow-control` | off | Let the server send control messages to the sampler, for example to stop a process. |
 | `--allow-disk-scan` | off | Let the server ask the sampler for a disk scan. Read [Allow disk scans](#allow-disk-scans). |
 | `--insecure` | off | Accept a self-signed TLS certificate of the server. |

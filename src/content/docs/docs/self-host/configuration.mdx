@@ -109,3 +109,5 @@ The `/metrics` endpoint counts the alert sends in `towertail_notify_sends_total`
 | `TT_LOG__FORMAT` | `log.format` | `json` | `json` or `text`. |
 | `TT_MCP__ENABLED` | `mcp.enabled` | `true` | When `false`, the server has no MCP endpoint, and `/mcp` gives 404. |
 | `TT_CLOUD__MANAGED` | `cloud.managed` | `false` | Keep `false` for a self-hosted server. |
+| `TT_STREAM__LIVE_INTERVAL` | `stream.live_interval` | `5s` | The sample interval that the server orders while a page shows the host. The minimum is `1s`. |
+| `TT_STREAM__IDLE_INTERVAL` | `stream.idle_interval` | `10s` | The sample interval that the server orders at other times. It must not be less than `stream.live_interval`. |
